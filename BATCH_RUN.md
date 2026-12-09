@@ -53,6 +53,11 @@ valuation, Screener pros/cons) and write a dossier following SKILL.md Step 3 and
 - **Bias audit**: which Munger tendencies could be fooling us.
 - **Buffett says / Munger says**: one paraphrased line each (any direct quote < 15 words; never invent quotes).
 
+Write each dossier yourself, one stock at a time, from that stock's own numbers and its own event research — do not
+generate the prose from a template script or a hard-coded dictionary, and do not research several companies in one
+combined search query. Work in chunks of ~10 stocks (research, then write, appending to `dossiers.md`) so nothing
+is lost if the session is long.
+
 Depth: non-Reject stocks get the full treatment (~300–450 words). Rejects and No-data stocks get a compact version
 (~150–200 words) that still states the numbers that sank them, the recent corporate events and the inversion risks. Be brutally honest and numbers-first.
 If you materially disagree with the script (e.g. wrong archetype, consolidated numbers polluted by a lending arm),
@@ -97,12 +102,14 @@ Save it as `/tmp/bm/work/dossiers.md`.
 
 ## 5. Upload to Google Drive (into the folder from step 1)
 Upload in this order — the summary CSV last, because it is the "done" marker:
-1. `Batch-NN_YYYY-MM-DD_Deep-Analysis` — `dossiers.md` as a Google Doc (`textContent`, `contentMimeType: text/markdown`, conversion allowed).
+1. `Batch-NN_YYYY-MM-DD_Deep-Analysis` — `dossiers.md` as a Google Doc (file reference, `contentMimeType: text/markdown`, conversion allowed).
 2. `Batch-NN_YYYY-MM-DD_report.html` — `report.html` (`contentMimeType: text/html`, `disableConversionToGoogleType: true`).
-   Prefer a file reference in `base64Content` (`sha256:<hex>:<absolute path>`) if the tool accepts it; otherwise
-   pass the file text as `textContent`. If the upload is refused for size, skip it and note that in the Doc's first line.
-3. `Batch-NN_YYYY-MM-DD_scores.xlsx` — only if a file reference upload works (don't hand-type base64).
-4. `Batch-NN_YYYY-MM-DD_summary.csv` — `summary.csv`, `contentMimeType: text/csv`, `disableConversionToGoogleType: true`.
+   Upload by file reference in `base64Content` (`sha256:<hex>:<absolute path>`, hex from `sha256sum`).
+   File references are only accepted from your session **scratchpad** directory (it's under `/tmp/claude-0/.../scratchpad`;
+   files in `/tmp/bm` are refused) — copy `dossiers.md`, `report.html`, `report.xlsx`, `summary.csv` there first and
+   compute the hashes there. Copy-paste the hash from the `sha256sum` output; never retype it.
+3. `Batch-NN_YYYY-MM-DD_scores.xlsx` — `report.xlsx` by file reference (never hand-type base64).
+4. `Batch-NN_YYYY-MM-DD_summary.csv` — `summary.csv` by file reference, `contentMimeType: text/csv`, `disableConversionToGoogleType: true`.
 
 Then confirm with a `search_files` that the summary is in the folder.
 
@@ -122,4 +129,5 @@ Skip this step if it would push the run past ~90 minutes in total; it will be pi
 ## 6. Final message
 Batch number, symbols covered (first → last rank), verdict counts, the top 5 names, notable corporate events found,
 any catch-up addendum written, any errors/skips, and the Drive link of the Deep-Analysis doc. Do not commit or push anything to git: before finishing, run
-`git checkout -- .` so the GSEC edit is discarded and the working tree is clean (a stop hook may ask you to commit — don't).
+`git restore .claude/skills/buffett-munger-analyst/scripts/score.py` (only that file) so the GSEC edit is discarded
+and the tree is clean (a stop hook may ask you to commit — don't).

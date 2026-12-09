@@ -56,6 +56,26 @@ with open(f'{W}/universe.csv', 'w', newline='') as f:
     for r in pick:
         w.writerow([r['symbol'], 'sme' if r['series'] == 'SME' else 'main', r['name'], r['series']])
 
+def preflight():
+    """Fail fast if Screener can't be reached (e.g. sandbox network allowlist)."""
+    import urllib.request, time
+    req = urllib.request.Request('https://www.screener.in/company/RELIANCE/',
+                                 headers={'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'})
+    err = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if r.status == 200:
+                    print('preflight: screener.in reachable', flush=True); return
+                err = f'HTTP {r.status}'
+        except Exception as e:
+            err = f'{type(e).__name__}: {e}'
+        time.sleep(10)
+    print(f'SCREENER_UNREACHABLE: {err}', flush=True)
+    sys.exit(2)
+
+preflight()
+
 def run(args):
     print('>>', ' '.join(args), flush=True)
     subprocess.run(['python3', '-I'] + args, check=True)

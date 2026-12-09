@@ -134,5 +134,5 @@ for i,(sym,board) in enumerate(lst):
             save(f'{sym}.s', body2); rec['s_years']=years_with_profit(body2.decode('utf-8','ignore'))
     rec['t']=time.strftime('%H:%M:%S')
     log(rec)
-    if i%25==0: print(i, sym, rec, 'delay', DELAY[0], flush=True)
+    print(i, sym, rec, 'delay', DELAY[0], flush=True)
 print('DONE', flush=True)

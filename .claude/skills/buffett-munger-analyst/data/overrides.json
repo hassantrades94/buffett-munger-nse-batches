@@ -1,0 +1,505 @@
+{
+ "MARICO": {
+  "arch": "staples",
+  "label": "Branded consumer staples (Parachute, Saffola)"
+ },
+ "PIDILITIND": {
+  "arch": "staples",
+  "label": "Consumer adhesives brand (Fevicol)",
+  "understand": 9,
+  "moat": 9,
+  "moat_source": "Fevicol and M-Seal: brands that are the category, plus influence with the carpenters and plumbers who choose the product.",
+  "risks": "Slower construction and real-estate cycles; input costs (VAM); ~60× earnings.",
+  "buffett_note": "About as close to a Buffett franchise as Indian markets offer, but ~60× earnings prices in a lot of growth.",
+  "munger_note": "A wonderful business. Wait patiently for a better price."
+ },
+ "TITAN": {
+  "skip_de_cap": true,
+  "de_note": "borrowings are mostly gold metal loans, i.e. hedged jewellery inventory, not structural debt",
+  "moat": 7,
+  "moat_source": "Tanishq's trust in a market where buyers fear being cheated on purity, plus watches and eyewear.",
+  "risks": "Gold-price swings and customs-duty changes; competition from family jewellers going national (Kalyan, Malabar) and Reliance/Tata rivals.",
+  "buffett_note": "Trust is a real moat in jewellery, but ~60× earnings is a price for perfection.",
+  "munger_note": "A great consumer franchise, priced for it."
+ },
+ "COALINDIA": {
+  "g2": 0.0,
+  "understand": 5,
+  "moat": 6,
+  "fragility": 3.0,
+  "label": "Coal mining near-monopoly (state-controlled)",
+  "moat_source": "State-controlled producer of about three-quarters of India's coal. Coal still fuels most of India's power generation.",
+  "risks": "Energy transition over decades; government sets prices and dividends and can direct the company to serve policy; a long-run decline in terminal value.",
+  "buffett_note": "Cheap on cash earnings with a huge dividend, and the valuation already assumes zero long-run growth. This is the PetroChina-type case: Buffett once bought a state-controlled resources company purely because it was cheap.",
+  "munger_note": "The controlling shareholder is the government, and its incentives are not the minority's. A melting ice cube, however cheap, fails the durability test."
+ },
+ "NAUKRI": {
+  "view": "standalone",
+  "label": "Classifieds franchise + venture portfolio",
+  "understand": 5,
+  "moat": 8,
+  "runway": 7,
+  "fragility": 1.5,
+  "arch": "holding",
+  "moat_source": "Naukri is India's dominant white-collar job marketplace. Recruiters go where candidates are and vice versa (network effect), margins are very high and it needs almost no capital. 99acres, Jeevansathi and Shiksha are smaller.",
+  "risks": "AI hiring tools and LinkedIn; weak IT-services hiring (its biggest customer group); reported numbers mix the core with a venture book (big wins in Zomato/Eternal and Policybazaar, several write-offs), which makes the accounts noisy.",
+  "buffett_note": "The Naukri franchise is a toll road on India's white-collar hiring, run by owner-minded founders. But the reported single-digit ROCE mixes it with a venture portfolio, so it says little about the core. Value the core and the stakes separately before paying ~48× reported earnings. As reported, there is no margin of safety.",
+  "munger_note": "The core is a lollapalooza of network effect, brand and habit. The venture bets are outside the circle of competence. Too hard as a whole at this price."
+ },
+ "IRCTC": {
+  "label": "Rail ticketing & catering monopoly (state-controlled)",
+  "understand": 8,
+  "moat": 9,
+  "fragility": 1.5
+ },
+ "RELIANCE": {
+  "arch": "diversified",
+  "label": "Conglomerate: oil-to-chemicals, Jio, Retail",
+  "understand": 4,
+  "moat": 5,
+  "fragility": 1.5,
+  "cyclical": false,
+  "moat_source": "Scale and integration in refining/petrochemicals, a dominant telecom (Jio) and India's largest retailer.",
+  "risks": "Capital intensity across new ventures (green energy, retail, telecom); returns on capital ~10%; holding-company complexity.",
+  "buffett_note": "An empire run by an accomplished owner, but it earns about 10% on a giant and growing capital base. That's below the 12% hurdle.",
+  "munger_note": "Too many moving parts. The too-hard pile is not an insult; it's where most conglomerates belong."
+ },
+ "DMART": {
+  "understand": 8,
+  "moat": 7,
+  "moat_source": "Lowest-cost grocery retailer, which owns its stores. Efficiency is the moat.",
+  "risks": "Quick-commerce apps (Blinkit, Zepto, Instamart) are taking urban top-up shopping; growth has slowed; ~73× earnings.",
+  "buffett_note": "Disciplined, owner-run and debt-free, like the retailers Buffett admires. But ~73× earnings already assumes a long runway that quick commerce threatens.",
+  "munger_note": "Low-cost retail is a wonderful model. The price assumes nothing changes, yet something is changing."
+ },
+ "PAGEIND": {
+  "label": "Innerwear brand licensee (Jockey)",
+  "understand": 8,
+  "moat": 7
+ },
+ "BHARTIARTL": {
+  "moat": 7,
+  "moat_source": "One of three private operators left after the 2016–19 price war. Spectrum scarcity and scale have turned Indian telecom into an oligopoly, with tariff hikes now sticking.",
+  "risks": "Capital intensity (5G, spectrum auctions), spectrum and AGR liabilities, tariff politics, Jio's aggression, and Africa currency risk via Airtel Africa.",
+  "buffett_note": "The decade's numbers are mediocre (ROCE median ~10%, two loss years) because of a brutal price war, and only now are returns rising. A business that needs constant capital, priced at ~38× earnings, already assumes the oligopoly behaves forever. No margin of safety.",
+  "munger_note": "Three-player markets can become wonderful once the irrational player stops. Whether that is permanent is the question. Leverage and spectrum auctions keep it out of the easy pile."
+ },
+ "HONASA": {
+  "moat_source": "Digital-first beauty brands (Mamaearth, The Derma Co, Aqualogica). Loyalty in mass beauty is shallow, and growth has been bought with heavy marketing.",
+  "risks": "Low entry barriers in D2C beauty; dependence on ad spend; a channel-inventory reset in FY25 showed how fragile reported growth can be; a short and loss-making record.",
+  "buffett_note": "A young brand house with losses in the record and single-digit returns on capital. Buffett buys brands people have loved for decades, not brands rented through advertising. Too early, and far too expensive at ~60× earnings.",
+  "munger_note": "A brand that must be re-bought every year with ad spend is not a moat. Come back after ten years of proof."
+ },
+ "ELGIEQUIP": {
+  "moat_source": "A credible No. 2 in Indian air compressors with a growing global footprint and a spares-and-service annuity.",
+  "risks": "Capital-goods cycles; global majors (Atlas Copco, Ingersoll Rand) as competitors; overseas subsidiaries have dragged returns at times.",
+  "buffett_note": "Conservatively financed engineering company: 18% ROCE, good cash conversion, no promoter games. But it lacks the pricing power of a true franchise, and at ~37× earnings it is priced like one.",
+  "munger_note": "A good business at a full price. Owners earn roughly the business's return over time, and today's price gives a chunk of that away."
+ },
+ "BLUESTONE": {
+  "moat_source": "Omnichannel jewellery brand. Jewellery moats come from decades of earned trust (Tanishq); BlueStone is still paying to build that trust.",
+  "risks": "Losses throughout the record; working-capital-heavy and gold-price-sensitive; Screener reports a promoter pledge of ~37% of promoter holding.",
+  "buffett_note": "Losses every year, debt, and a valuation that assumes it becomes the next Titan. Start-ups and turnarounds are outside the Buffett playbook.",
+  "munger_note": "Pledged promoter shares plus losses: out. This doesn't need cleverness."
+ },
+ "PAYTM": {
+  "moat_source": "Large consumer and merchant payments network (QR codes, soundboxes). But UPI is a free, government-designed rail, which caps the economics of payments.",
+  "risks": "The RBI's 2024 action against Paytm Payments Bank showed regulatory dependence; zero-MDR UPI; profitability is recent and partly from other income; PhonePe and Google Pay dominate UPI share.",
+  "buffett_note": "Nine loss years in the record. Berkshire itself invested in Paytm in 2018 and sold out at a loss in 2023. A recent profit is not the long, consistent earning power the filters ask for.",
+  "munger_note": "A business built on a free product designed by the government, whose regulator has already bitten once. Too hard, and nowhere near cheap."
+ },
+ "VRLLOG": {
+  "moat_source": "India's largest less-than-truckload road network, with an owned fleet and dense branches, giving a cost and density edge.",
+  "risks": "Diesel and driver costs, fragmented competition, capital intensity; D/E includes lease liabilities.",
+  "buffett_note": "An honest, well-run trucking network with real cash flow. But ~17% pre-tax ROCE (~13% after tax) barely clears a 12% hurdle, so growth adds little value. Fairly priced at best.",
+  "munger_note": "Trucking is a hard business. Density helps, but one fuel or freight squeeze away from mediocre returns. Pass."
+ },
+ "WESTLIFE": {
+  "moat_source": "McDonald's master franchisee for West & South India. The moat belongs to McDonald's; Westlife earns operator returns.",
+  "risks": "Earnings near zero today; large lease liabilities; consumer slowdown; royalty step-ups.",
+  "buffett_note": "The franchisee pays the royalty and carries the leases while the brand owner keeps the moat. Earnings are near zero, so there is nothing to value yet.",
+  "munger_note": "Renting someone else's moat with borrowed money and thin margins. No."
+ },
+ "GESHIP": {
+  "moat_source": "None structural. Freight rates are set by global supply and demand. The edge is disciplined, counter-cyclical capital allocation and a strong balance sheet.",
+  "risks": "Tanker and dry-bulk freight cycles, the offshore-drilling cycle, vessel-price swings.",
+  "buffett_note": "A well-run company in a bad industry. When strong management meets weak economics, the economics usually win. It looks cheap (~5×) on what may be cyclical earnings, which is how commodity businesses look near a peak.",
+  "munger_note": "The discipline deserves respect, but a commodity business with no pricing power stays out, however cheap it looks."
+ },
+ "RAYMONDREL": {
+  "moat_source": "Develops Raymond's legacy Thane land bank. That is a land-cost advantage, not a durable moat.",
+  "risks": "Execution, property cycle, negative operating cash flow during construction, short standalone record since the 2025 demerger.",
+  "buffett_note": "A recently demerged developer with a land bank and a short record. Developers consume cash until projects finish. Not a business that can be valued with confidence.",
+  "munger_note": "Too hard."
+ },
+ "WOCKPHARMA": {
+  "moat_source": "An antibiotic R&D pipeline with real potential but binary outcomes. The legacy generics business has no moat.",
+  "risks": "Long record of losses; past US FDA import alerts at its plants (2013); debt restructuring history; dependence on new-drug approvals turning into profits.",
+  "buffett_note": "Eight loss years in ten, and a valuation that rests on drug approvals that have not yet produced profits. That is speculation, not investment.",
+  "munger_note": "Binary R&D plus a troubled history is the too-hard pile at best."
+ },
+ "LEMONTREE": {
+  "moat_source": "Mid-market hotel brand with a growing asset-light management arm. The owned hotels are capital-heavy.",
+  "risks": "Hotel cycles, high debt, capitalised interest, a decade of mostly single-digit returns on capital.",
+  "buffett_note": "Hotels are capital-hungry, and ten years of ~5% median ROCE prove it. The current upcycle is already in the price.",
+  "munger_note": "Leverage plus cyclicality plus low returns: three strikes."
+ },
+ "NUVOCO": {
+  "moat_source": "Regional cement player (East India) owned by the Nirma group. Cement can have regional cost moats; Nuvoco's returns show it does not have one.",
+  "risks": "Debt from the 2020 Emami Cement acquisition; consolidation by UltraTech and Adani; ROCE ~5% median.",
+  "buffett_note": "Earning ~5% on capital against a 12% hurdle destroys value, whatever the cement cycle does.",
+  "munger_note": "A sub-scale player in an industry being consolidated by two giants. Invert: they win, Nuvoco doesn't."
+ },
+ "DIVGIITTS": {
+  "moat_source": "Niche transfer-case and torque-transfer systems for 4WD/AWD vehicles. Real engineering capability, but heavy reliance on a few customers.",
+  "risks": "Customer concentration, transition to EV drivetrains, negative free cash flow while building capacity.",
+  "buffett_note": "Small, debt-free and competent, but free cash flow has been negative over the record and the stock trades at ~35× earnings. Not cheap enough for what is known.",
+  "munger_note": "Customer concentration plus a technology transition is an inversion risk that can't be sized."
+ },
+ "VENUSPIPES": {
+  "moat_source": "Stainless-steel pipes and tubes. Competitive and raw-material driven, with no evident moat.",
+  "risks": "Working-capital heavy (CFO/NP ~0.5); negative free cash flow; promoter stake down ~5 pp; ~5% annual share dilution.",
+  "buffett_note": "High reported ROCE, but half of earnings get stuck in working capital, promoters are selling while new shares are issued, and the price is ~38× earnings.",
+  "munger_note": "When accounting profit and cash diverge, believe the cash. Out."
+ },
+ "KRISHNADEF": {
+  "moat_source": "Small supplier of materials for naval shipbuilding. Government procurement drives the orders.",
+  "risks": "Tiny scale, lumpy orders, promoter ownership down ~18 pp since Dec 2023 alongside ~7% annual dilution, ~46× earnings.",
+  "buffett_note": "A tiny company riding a defence boom: ~14% ROCE and ~46× earnings. The record is too short and the price too rich.",
+  "munger_note": "Insider ownership falling fast during a hot theme is a signal worth more than the theme."
+ },
+ "RKFORGE": {
+  "moat_source": "Forgings supplier to commercial vehicles, railways and export customers. A scale player, but it competes on cost.",
+  "risks": "Capital-intensive, ROCE ~10%, negative free cash flow, ~78× earnings.",
+  "buffett_note": "A capital-hungry forging business earning about its cost of capital, priced at ~78× earnings. The numbers do not support the price.",
+  "munger_note": "Ordinary returns at an extraordinary price. That gap usually closes against the buyer."
+ },
+ "SIMPLEXINF": {
+  "moat_source": "None. EPC contracting is won by bidding.",
+  "risks": "Years of losses, debt restructuring, promoter pledge ~33%, contingent liabilities above net worth, shrinking revenue.",
+  "buffett_note": "Losses, shrinking sales, leverage and pledged promoter shares. Any one of these would disqualify it.",
+  "munger_note": "Inversion is easy here: many ways to lose, few ways to win. Out."
+ },
+ "SEJALLTD": {
+  "moat_source": "Small glass processor with no evident moat.",
+  "risks": "Five loss years in the record, a recent surge from a low base, debt, promoter stake down.",
+  "buffett_note": "A long loss history and one burst of growth. One good stretch does not make a record.",
+  "munger_note": "Turnaround stories are seductive and usually disappoint. Pass."
+ },
+ "ALIVUS": {
+  "moat_source": "API manufacturer (ex-Glenmark Life Sciences) for chronic therapies, with regulatory-compliant plants. APIs compete on cost and compliance rather than brand.",
+  "risks": "Customer concentration (historically Glenmark), Chinese API competition, a new controlling owner (Nirma, 2024) with no record here yet.",
+  "buffett_note": "Cash-generative with good margins, but API manufacturing is a cost-and-compliance business, not a franchise, and the new owner's capital-allocation record has yet to be written.",
+  "munger_note": "Wait for a few years of the new owner's behaviour before trusting the numbers."
+ },
+ "UNIPARTS": {
+  "moat_source": "Precision components for off-highway machinery (agriculture, construction). Export-led, with long customer relationships.",
+  "risks": "Cyclical end-markets in the US and Europe, customer concentration, revenue shrinking recently (3-yr sales CAGR negative).",
+  "buffett_note": "Decent returns (~18% ROCE), strong cash conversion and a sane price (~17×), but shrinking revenue and cyclical end-markets. A fair business at a fair price is not a Berkshire buy.",
+  "munger_note": "Not bad, not great. The index-fund alternative wins."
+ },
+ "FSL": {
+  "moat_source": "Customer-experience and back-office outsourcing for healthcare, banking and telecom clients. Switching costs are modest.",
+  "risks": "Generative AI is automating exactly the call-centre and back-office work FSL sells; client concentration; acquisition-led growth.",
+  "buffett_note": "Steady and cash-generative, but only ~15% ROCE, in a business AI is starting to automate. At ~24× earnings the price ignores that risk.",
+  "munger_note": "Invert: what kills a BPO in 2026? Software that answers the phone. A large risk to wave away."
+ },
+ "NPST": {
+  "moat_source": "UPI switching and digital-payments software for banks, riding UPI's growth.",
+  "risks": "Small scale, client concentration, weak cash conversion (CFO/NP ~0.56), negative free cash flow, promoter stake down ~7 pp, ~76× earnings.",
+  "buffett_note": "High reported ROCE, but profits are not turning into cash, and the price assumes years of hyper-growth.",
+  "munger_note": "An exciting theme, a tiny company and a rich price. That mix usually favours the seller."
+ },
+ "TASTYBITE": {
+  "moat_source": "Ready-to-eat Indian food brand, mainly in US retail, plus food service. A Mars subsidiary.",
+  "risks": "Very thin free float (74% promoter), US retail competition, returns diluted by recent capex, ~62× earnings.",
+  "buffett_note": "A decent niche food business with a strong parent. But returns have been ordinary and the price (~62× earnings) is one for a great franchise.",
+  "munger_note": "A franchise price for a niche product. Pass."
+ },
+ "UFLEX": {
+  "moat_source": "Integrated flexible packaging and films with global scale. Films are commodity-like.",
+  "risks": "Film price cycles (BOPET oversupply), leverage (D/E ~1.3), heavy capex with negative free cash flow, group complexity.",
+  "buffett_note": "Very cheap (~5× earnings) because the economics are poor: ~10% ROCE, leverage and negative free cash flow. A fair company at a wonderful price is the cigar butt Buffett gave up for better businesses.",
+  "munger_note": "Cheap for a reason. Low returns compound into low results."
+ },
+ "GANDHAR": {
+  "moat_source": "White oils and specialty lubricants for consumer, pharma and industrial customers. Some customer stickiness, but at heart a processing-margin business.",
+  "risks": "Base-oil price swings, thin margins (~6%), growth stalled (3-yr sales ~1%), short listed record (2023 IPO).",
+  "buffett_note": "Cheap at ~5× earnings with ~22% median ROCE, but thin margins and stalled growth make it a processor, not a franchise. A bargain, not a Berkshire-style compounder.",
+  "munger_note": "A decent business at a cheap price, but there is no lollapalooza here."
+ },
+ "AYMSYNTEX": {
+  "moat_source": "Synthetic yarn maker. Commodity textiles.",
+  "risks": "Commodity spreads, ROCE ~8%, promoter stake down ~8 pp.",
+  "buffett_note": "Textiles taught Buffett his costliest lesson at Berkshire's own mills. A yarn maker earning ~8% on capital is that lesson.",
+  "munger_note": "Commodity business, low returns. Pass."
+ },
+ "IGPL": {
+  "moat_source": "Phthalic anhydride (a plasticiser intermediate). A commodity chemical where cost position is all.",
+  "risks": "Spread collapse (5-yr profit CAGR deeply negative), Chinese supply, cyclicality.",
+  "buffett_note": "The median ROCE (~25%) flatters it: it reflects boom years, and profits have collapsed since. A commodity chemical with no pricing power is not a Buffett business, even at ~10× earnings.",
+  "munger_note": "Cycles fool people into treating peak returns as normal. Don't extrapolate the boom."
+ },
+ "ICICIAMC": {
+  "established": true
+ },
+ "LGEINDIA": {
+  "established": true
+ },
+ "HYUNDAI": {
+  "established": true
+ },
+ "SBIFUNDS": {
+  "established": true
+ },
+ "TATACAP": {
+  "established": true
+ },
+ "HDFCBANK": {
+  "moat_source": "Low-cost deposit franchise, distribution reach, and a three-decade record of conservative underwriting with low bad loans.",
+  "risks": "The July 2023 merger with parent HDFC Ltd brought in a large mortgage book funded by costlier borrowings. Loan growth has had to slow while deposits catch up, and returns on equity have dipped.",
+  "buffett_note": "The kind of bank Buffett likes: cheap deposits, disciplined lending, no blow-ups over decades. The merger has diluted returns for now. At ~17× earnings the price is fair rather than cheap, so wait for a margin of safety.",
+  "munger_note": "A great franchise digesting a big merger. Fair-priced quality is acceptable, but the post-merger returns need to prove themselves first."
+ },
+ "ICICIBANK": {
+  "moat_source": "Deposit franchise plus best-in-class technology and underwriting since the 2018–19 clean-up.",
+  "risks": "A lending cycle turning; the governance lapse of 2018 (the previous CEO's loan-for-favour case) shows how quickly culture can slip.",
+  "buffett_note": "A much-improved bank with strong returns now. The ten-year median ROE (~14%) includes the bad-loan years, so the record is shorter than it looks. At ~20× earnings there is no margin of safety.",
+  "munger_note": "The turnaround did turn, which is rare. The question is durability across a full credit cycle."
+ },
+ "KOTAKBANK": {
+  "moat_source": "Conservative, well-capitalised bank with a strong brand among affluent customers. Owner-operator culture under Uday Kotak (stepped down as CEO in 2023).",
+  "risks": "The RBI barred new digital customers and new credit cards in April 2024 over IT shortcomings (lifted Feb 2025); first non-founder CEO; low leverage keeps ROE modest.",
+  "buffett_note": "Conservative almost to a fault, which Buffett respects. But ROE (~14% median) is only modestly above a 12% hurdle, and ~24× earnings leaves nothing for error.",
+  "munger_note": "Sound, but the founder has stepped back. Watch the culture before paying up."
+ },
+ "BAJFINANCE": {
+  "moat_source": "Data-driven consumer lending at scale: cross-sell to a very large customer base and fast credit decisions.",
+  "risks": "Unsecured consumer credit is the first thing to break in a downturn; leverage (~4–5× equity); the RBI's 2023 curbs on two digital lending products (lifted 2024) show regulatory exposure.",
+  "buffett_note": "An exceptional growth lender with ~20% ROE, but it runs on borrowed money in unsecured credit, and ~31× earnings assumes the cycle never bites.",
+  "munger_note": "High returns from leverage in consumer credit look wonderful until the cycle turns. The price leaves no room for that day."
+ },
+ "CHOLAFIN": {
+  "risks": "Vehicle and SME loans are cyclical; leverage of ~6–7× equity magnifies any rise in credit costs.",
+  "munger_note": "A well-run lender, but leverage means owners carry the credit cycle."
+ },
+ "MUTHOOTFIN": {
+  "moat_source": "India's largest gold-loan lender: branch density, fast disbursal and customer trust. Gold collateral limits losses.",
+  "risks": "Margins already compressing: net interest margin fell from ~13.4% to ~10.4% in Q1 FY27 as competition and lower yields bit, and the stock was down ~26% for the year by August 2026. Recent profits are flattered by the gold rally (FY26 profit doubled). A sharp gold-price fall would hit collateral cover and demand; RBI gold-loan rules keep changing.",
+  "buffett_note": "A consistent, high-return lender: ~23% median ROE over a decade, no loss years, short-tenure loans backed by gold. The valuation uses a 20% sustainable ROE, well below the recent ~31%, and still shows a modest margin of safety at ~9× earnings.",
+  "munger_note": "Collateralised lending with a decade of proof, at a price that already assumes margins fall. Passes, narrowly. Respect the gold cycle and don't treat the windfall year as normal."
+ },
+ "TCS": {
+  "moat_source": "The largest Indian IT firm, with very high ROCE and payouts. Client relationships and switching costs in long outsourcing contracts.",
+  "risks": "Generative AI is automating coding and support work billed by headcount; growth has slowed to mid-single digits; US visa and tariff policy; currency.",
+  "buffett_note": "Superb capital-light economics: net cash, ROCE of 30–50%, most earnings paid out. But the moat is labour arbitrage, and AI may compress it. The valuation already caps growth at 7%, and still the price leaves no margin of safety.",
+  "munger_note": "Invert: what kills an IT-services firm? Software that writes software. Great past, uncertain future, full price."
+ },
+ "INFY": {
+  "moat_source": "The No. 2 Indian IT firm, with a strong balance sheet and payouts. Client relationships and switching costs in long outsourcing contracts.",
+  "risks": "Generative AI is automating coding and support work billed by headcount; growth has slowed to mid-single digits; US visa and tariff policy; currency.",
+  "buffett_note": "Superb capital-light economics: net cash, ROCE of 30–50%, most earnings paid out. But the moat is labour arbitrage, and AI may compress it. The valuation already caps growth at 7%, and still the price leaves no margin of safety.",
+  "munger_note": "Invert: what kills an IT-services firm? Software that writes software. Great past, uncertain future, full price."
+ },
+ "HCLTECH": {
+  "moat_source": "IT services plus a software-products arm. Client relationships and switching costs in long outsourcing contracts.",
+  "risks": "Generative AI is automating coding and support work billed by headcount; growth has slowed to mid-single digits; US visa and tariff policy; currency.",
+  "buffett_note": "Superb capital-light economics: net cash, ROCE of 30–50%, most earnings paid out. But the moat is labour arbitrage, and AI may compress it. The valuation already caps growth at 7%, and still the price leaves no margin of safety.",
+  "munger_note": "Invert: what kills an IT-services firm? Software that writes software. Great past, uncertain future, full price."
+ },
+ "ITC": {
+  "moat_source": "Near-monopoly in Indian cigarettes (Gold Flake, Classic) with enormous pricing power, plus a growing FMCG business funded by tobacco cash. Hotels were demerged in January 2025.",
+  "risks": "Sin-tax changes in any budget; regulation; ESG-driven selling; diversification into lower-return businesses.",
+  "buffett_note": "Buffett once admired cigarette economics (cheap to make, habit-forming, brand-loyal) yet kept Berkshire out of tobacco. As a business ITC is outstanding: ~35% ROCE, debt-free, high payout. At ~20× earnings it's fair but not cheap.",
+  "munger_note": "Wonderful economics in a product with heavy social costs. Some would decline on principle; the framework scores the economics and flags the tax risk."
+ },
+ "HINDUNILVR": {
+  "moat_source": "India's largest FMCG company: brands across soaps, detergents, tea and personal care, with unmatched distribution reach. Unilever owns ~62%.",
+  "risks": "Volume growth has slowed to low single digits; D2C brands and quick commerce erode shelf power; royalty and related-party payments to the parent.",
+  "buffett_note": "A textbook consumer franchise, but growth has stalled and ~47× earnings asks for a return to double-digit growth.",
+  "munger_note": "Great brands, wrong price. The parent's royalty is a toll that minority owners pay."
+ },
+ "NESTLEIND": {
+  "moat_source": "Maggi, Nescafé, KitKat and infant nutrition. Strong brands with very high returns on capital.",
+  "risks": "Royalty to the Swiss parent (a related-party toll on minority owners); slower urban demand; ~60× earnings.",
+  "buffett_note": "A wonderful business (ROCE ~90%), but ~63× earnings means the next decade's growth is already paid for.",
+  "munger_note": "Quality is not in doubt; the price is."
+ },
+ "BRITANNIA": {
+  "moat_source": "Biscuit brands (Good Day, Marie Gold, NutriChoice) with national distribution.",
+  "risks": "Commodity input costs (wheat, sugar, palm oil); competition in biscuits; management transitions.",
+  "buffett_note": "A strong food brand with high returns, priced at ~44× earnings for growth of ~6–8%. That doesn't add up to a margin of safety.",
+  "munger_note": "Good brand, full price."
+ },
+ "ASIANPAINT": {
+  "moat_source": "Long-time decorative-paint leader: dealer network, tinting machines and supply-chain speed that rivals took decades to copy.",
+  "risks": "Grasim's Birla Opus (launched Feb 2024) and JSW Paints are spending heavily to win dealers, which is pressuring volumes and margins; 3-yr sales growth ~1%.",
+  "buffett_note": "One of India's great moats is now under the most serious attack in its history. At ~50× earnings the price still assumes the moat holds untouched.",
+  "munger_note": "When a deep-pocketed conglomerate decides to enter your market, invert: what does the leader earn in five years? Too uncertain at this price."
+ },
+ "LICI": {
+  "moat_source": "India's dominant state-owned life insurer with an unmatched agency network and brand trust.",
+  "risks": "Losing share to private insurers; the government owns the overwhelming majority and can direct investments; value depends on embedded value, which this model does not compute.",
+  "buffett_note": "Insurance float can be wonderful, but only with disciplined underwriting and owner-aligned management. Here the controlling owner is the state. It looks cheap, but needs an embedded-value check before any judgement.",
+  "munger_note": "Too big to fail is not the same as run for minority shareholders."
+ },
+ "HINDZINC": {
+  "moat": 6,
+  "label": "Zinc-silver miner (Vedanta-controlled)",
+  "moat_source": "One of the world's lowest-cost zinc miners thanks to high-grade Rajasthan ore, plus a large silver by-product.",
+  "risks": "Zinc and silver prices; controlled by Vedanta, whose parent carries heavy debt and relies on dividends from its subsidiaries. That's an incentive to over-distribute or move cash across the group.",
+  "buffett_note": "A genuine cost advantage, but commodity prices set the earnings, and the controlling shareholder's debt creates conflicts for minority owners.",
+  "munger_note": "Low cost is real, but the incentives of the controlling owner fail the trust test.",
+  "incentive_conflict": "controlled by Vedanta, whose indebted parent depends on dividends and brand fees from the group"
+ },
+ "VEDL": {
+  "moat_source": "Diversified natural-resources group (zinc via Hindustan Zinc, aluminium, oil & gas, iron ore) being split into separate listed companies.",
+  "risks": "The parent's debt has historically been serviced through large dividends and brand fees from the listed company, an incentive conflict for minority holders; commodity cycles.",
+  "buffett_note": "Commodity earnings plus a controlling shareholder that needs the cash. Not a Buffett business.",
+  "munger_note": "Incentives explain outcomes. Here they point away from the minority shareholder.",
+  "incentive_conflict": "the indebted parent (Vedanta Resources) relies on dividends and brand fees from the listed company"
+ },
+ "HAL": {
+  "moat_source": "India's state-owned military aircraft and helicopter maker, effectively the sole domestic supplier, with a multi-year order book.",
+  "risks": "One customer, who is also the controlling owner; execution delays (Tejas deliveries); ~38× earnings.",
+  "buffett_note": "A monopoly supplier with a long order book, but government-controlled and priced at ~38× earnings. The quality is real; the price is not attractive.",
+  "munger_note": "A monopoly that serves the state's goals first. Fine business, full price."
+ },
+ "BEL": {
+  "moat_source": "State-owned defence electronics leader (radars, missiles systems, communications) with a multi-year order book.",
+  "risks": "Government as controlling owner and main customer; order lumpiness; ~47× earnings.",
+  "munger_note": "Real capability, but the price discounts years of perfect execution."
+ },
+ "BAJAJ-AUTO": {
+  "moat_source": "Strong export franchise (Africa, Latin America) and a premium motorcycle portfolio with KTM and Triumph.",
+  "risks": "The 2025 rescue of KTM's troubled Austrian parent brings a turnaround inside the group; consolidated debt includes the new captive-finance arm; EV disruption.",
+  "buffett_note": "Owner-minded management and high returns on capital, but the KTM rescue is the kind of turnaround Buffett avoids. Fair, not cheap.",
+  "munger_note": "Good business; watch whether the KTM rescue becomes a capital sink."
+ },
+ "EICHERMOT": {
+  "moat_source": "Royal Enfield's dominance in mid-size (250–750cc) motorcycles: a brand with cult loyalty.",
+  "risks": "Harley-Davidson (with Hero) and Triumph (with Bajaj) are attacking its core segment; EV transition.",
+  "buffett_note": "A real brand moat with ~30% ROCE and no debt. At ~38× earnings it's a wonderful business waiting for a better price.",
+  "munger_note": "Great brand. Price is the only issue."
+ },
+ "MARUTI": {
+  "moat_source": "India's largest car maker (~40% share): the widest service network and the lowest cost per car.",
+  "risks": "Lost share as buyers shifted to SUVs; EV transition; royalty to parent Suzuki (~58% owner).",
+  "munger_note": "Scale moat intact but eroding at the edges; the parent's royalty is a toll on minorities."
+ },
+ "HDFCAMC": {
+  "moat_source": "One of India's largest mutual-fund managers: brand, distribution and asset-light scale economics.",
+  "risks": "SEBI periodically cuts fee caps; markets set the AUM; passive funds compete on cost.",
+  "buffett_note": "A capital-light toll on India's savings boom with ~30%+ ROE, but ~38× earnings rides on rising markets.",
+  "munger_note": "A wonderful business model. Regulation sets the toll rate, and the price assumes it stays generous."
+ },
+ "ADANIPORTS": {
+  "moat_source": "India's largest private port operator: a real infrastructure moat with long concessions.",
+  "risks": "Group-level leverage and capital-hungry expansion; group controversies: SEBI dismissed the Hindenburg-linked allegations in Sept 2025, and the US criminal case was dropped in 2026.",
+  "buffett_note": "A genuine port moat. But ROCE (~14% median) is only modestly above the hurdle and the price leaves no margin of safety.",
+  "munger_note": "The regulators have closed their cases, but the group's debt-funded expansion and web of related companies keep it in the too-hard pile."
+ },
+ "ADANIENT": {
+  "moat_source": "Group incubator (airports, new energy, roads, data centres, mining). Value depends on many projects still being built.",
+  "risks": "Low returns (~7.5% ROCE median), heavy capex funded by debt and equity raises; group controversies (SEBI dismissed the Hindenburg-linked allegations in 2025; the US criminal case was dropped in 2026).",
+  "buffett_note": "An incubator earning below its cost of capital and priced at ~100× earnings. Nothing here fits the filters.",
+  "munger_note": "Too hard. Too many projects, too much capital, too little return so far."
+ },
+ "INDIGO": {
+  "understand": 6,
+  "moat_source": "India's largest airline, the lowest-cost operator in a duopoly-like market.",
+  "risks": "Fuel, currency, lease liabilities, and labour and regulatory shocks; airlines have destroyed more capital than almost any industry.",
+  "buffett_note": "Buffett's 2007 letter names airlines as the worst kind of business: rapid growth, heavy capital needs, little profit. Berkshire's 2016–20 airline stakes ended in a full exit. Even the best-run airline earns little over a cycle.",
+  "munger_note": "Best operator, worst industry. Out."
+ },
+ "WAAREEENER": {
+  "arch": "solar",
+  "moat_source": "India's largest solar-module maker, now adding cells. Scale helps, but modules are a global commodity where Chinese overcapacity sets prices.",
+  "risks": "Profits are at a policy-driven peak: domestic protection (approved-maker lists, import duties) and high-priced US exports. US tariff and trade-case risk; a capacity glut as many Indian rivals expand at once.",
+  "buffett_note": "A boom in a commodity product. Earnings are averaged over five years here because today's margins come from policy and a US export window, not pricing power. Buffett avoids businesses whose economics depend on government support.",
+  "munger_note": "Technology commodities reward customers, not owners. When every competitor is adding capacity, invert: what are margins in five years?"
+ },
+ "PREMIERENE": {
+  "arch": "solar",
+  "moat_source": "Solar cell and module maker. Integrated cells are scarcer in India for now, but this is a commodity product.",
+  "risks": "Same policy-driven boom as the sector, with a coming capacity glut.",
+  "munger_note": "A commodity in a boom. Don't mistake peak margins for a moat."
+ },
+ "SAATVIKGL": {
+  "arch": "solar"
+ },
+ "VIKRAMSOLR": {
+  "arch": "solar"
+ },
+ "WEBELSOLAR": {
+  "arch": "solar"
+ },
+ "WAAREEINDO": {
+  "arch": "solar"
+ },
+ "SURANASOL": {
+  "arch": "solar"
+ },
+ "ALPEXSOLAR": {
+  "arch": "solar"
+ },
+ "APS": {
+  "arch": "solar"
+ },
+ "SAHAJSOLAR": {
+  "arch": "solar"
+ },
+ "DIXON": {
+  "arch": "ems",
+  "moat_source": "India's largest electronics contract manufacturer (phones, TVs, appliances for global brands). Scale and execution, but the brands hold the pricing power.",
+  "risks": "Thin 4% margins; customer concentration; dependence on production-linked incentives (PLI); ~54× earnings.",
+  "buffett_note": "By the numbers a compounding machine: ~30% ROCE for a decade and 40%+ annual growth. But the moat is execution, not pricing power. Thin 4% margins show the brands it builds for hold the power. At ~54× earnings there is no margin of safety for a margin squeeze.",
+  "munger_note": "Munger cared most about returns on capital, and these are excellent. Durability is the doubt: customer concentration and government incentives. Wonderful numbers, uncertain moat, full price."
+ },
+ "KAYNES": {
+  "arch": "ems"
+ },
+ "AMBER": {
+  "arch": "ems"
+ },
+ "SYRMA": {
+  "arch": "ems"
+ },
+ "AVALON": {
+  "arch": "ems"
+ },
+ "PGEL": {
+  "arch": "ems"
+ },
+ "CENTUM": {
+  "arch": "ems"
+ },
+ "RECLTD": {
+  "moat_source": "State-owned lender to India's power sector (a subsidiary of PFC since 2019). Sovereign backing gives it cheap bond funding.",
+  "risks": "Borrowers are largely state power utilities with weak finances that depend on state support; a history of bad loans to private power projects; leverage of ~7× equity; the government sets dividends and policy roles.",
+  "buffett_note": "Under five times earnings, below book value, ~20% ROE. This is the PetroChina-type case: Buffett once bought a state-controlled company simply because it was very cheap against its cash earnings. On numbers alone, the Buffett filter passes.",
+  "munger_note": "Leverage, state control and borrowers that need bailing out every few years. The price is cheap, but the incentives fail. Munger says no, so Berkshire does not buy."
+ },
+ "20MICRONS": {
+  "moat_source": "Processed industrial minerals (calcium carbonate, kaolin and specialty grades) for paints, plastics and rubber. Customer approvals and mineral access give a small, local edge.",
+  "risks": "Small company; dependence on industrial demand; limited pricing power.",
+  "buffett_note": "Steady ~19% ROCE, steady margins, about 10× earnings: the kind of small, cheap, decent business Buffett bought in his partnership days.",
+  "munger_note": "Decent and cheap, but not great. The returns don't compound fast enough to beat the alternatives."
+ },
+ "PETRONET": {
+  "psu": true,
+  "label": "LNG import terminals (PSU-promoted)",
+  "moat_source": "India's largest LNG import terminals (Dahej, Kochi), with long-term use-or-pay contracts. The promoters are GAIL, ONGC, IOC and BPCL, and the board has traditionally been chaired by the Petroleum Secretary.",
+  "risks": "The promoters are also its biggest customers, an incentive conflict over tariffs; new LNG terminals competing; a large petrochemical project at Dahej could lower returns; LNG price spikes cut volumes.",
+  "buffett_note": "A toll-booth business: debt-free, ~27% ROCE, ~11× earnings. The numbers pass Buffett's price test.",
+  "munger_note": "A toll road whose owners are also its main customers will not be allowed to raise tolls freely. The petrochemical diversification is the kind of capital allocation Munger distrusts."
+ },
+ "SBICARD": {
+  "psu": true,
+  "label": "Credit cards (SBI-controlled)",
+  "moat_source": "India's No. 2 credit-card issuer, with access to State Bank of India's huge customer base.",
+  "risks": "Unsecured credit: delinquencies rose sharply in 2024–25 and the RBI raised capital requirements on unsecured consumer loans in Nov 2023; competition from bank-fintech co-branded cards; SBI as controlling owner.",
+  "buffett_note": "High historical returns (~24% median ROE), but the recent credit-cost spike shows the cyclicality. The margin of safety is just short of what a merely good business needs.",
+  "munger_note": "A strong franchise at a fair price. Munger would accept it, but only if the credit cycle has turned."
+ }
+}

@@ -6,6 +6,14 @@ the results to Google Drive. Google Drive is the only record of what is done —
 
 Drive folder: **`Buffett-Munger NSE Analysis (Rs 1k-1L cr)`** in My Drive (root).
 
+**Excluded sectors (user instruction, 2026-12-09): finance and alcoholic beverages are ignored entirely.**
+That means banks, small-finance banks, NBFCs, HFCs, MFIs, insurers, insurance brokers, AMCs, wealth managers,
+stock brokers, exchanges/depositories/registrars, rating agencies, investment/holding companies, payment and
+lending fintechs, and any maker of beer, wine or spirits. They are marked `status = excluded` (with
+`exclude_reason`) in the queue and `run_batch.py` never picks them. If you meet a stock in a batch that is clearly
+one of these but isn't marked, leave it out of the dossiers and list it under "Skipped (excluded sector)" in the doc
+header and final message. (Software vendors to banks, card manufacturers and real-estate developers are NOT finance.)
+
 ## 0. Philosophy (read first)
 Load the skill at `.claude/skills/buffett-munger-analyst/SKILL.md` and read its three references
 (`buffett-letters-digest.md`, `munger-mental-models.md`, `scoring-rubric.md`) before judging anything.
@@ -119,7 +127,8 @@ Batches written before the corporate-events rule (2026-12-09) have no events sec
 2. For each such batch NN (lowest first), it needs a catch-up if there is no file titled `Batch-NN_*_Events-Addendum`
    AND `search_files` with `parentId = '<folderId>' and title contains 'Batch-NN' and fullText contains 'Recent corporate events'`
    returns nothing.
-3. For the first batch that needs it (only one per run): read its `Batch-NN_*_summary.csv` for the symbols, research
+3. For the first batch that needs it (only one per run): read its `Batch-NN_*_summary.csv` for the symbols (drop any
+   symbol marked `excluded` in `queue/universe_1k_1L.csv` — finance and alcohol are not covered), research
    each stock's last-24-month events exactly as in §4a (web search; Screener announcements are not available here
    unless you re-crawl, which you should not), and write `Batch-NN_<today>_Events-Addendum` as a Google Doc: per stock,
    the dated event bullets, how they change the judgement, and a revised verdict if they change it (otherwise

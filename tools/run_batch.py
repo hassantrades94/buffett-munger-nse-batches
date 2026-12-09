@@ -28,9 +28,12 @@ if os.path.exists(done_path):
     done = {l.strip().upper() for l in open(done_path) if l.strip()}
 
 uni = list(csv.DictReader(open(os.path.join(REPO, 'queue', 'universe_1k_1L.csv'))))
-pending = [r for r in uni if r['symbol'].upper() not in done]
+# Finance (banks, NBFCs, insurers, AMCs, brokers, exchanges, investment cos) and alcoholic-beverage companies
+# are excluded by the user: status == 'excluded' in the queue (reason in exclude_reason). Never analyse them.
+eligible = [r for r in uni if r.get('status') != 'excluded']
+pending = [r for r in eligible if r['symbol'].upper() not in done]
 pick = pending[:N]
-print(f'universe {len(uni)} | done {len(done)} | pending {len(pending)} | picking {len(pick)}', flush=True)
+print(f'universe {len(uni)} | excluded {len(uni) - len(eligible)} | done {len(done)} | pending {len(pending)} | picking {len(pick)}', flush=True)
 if not pick:
     print('ALL_DONE'); sys.exit(0)
 

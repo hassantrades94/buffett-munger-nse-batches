@@ -85,6 +85,7 @@ run([f'{SK}/scripts/parse_screener.py', f'{W}/screener/pages', f'{W}/parsed.json
 run([f'{SK}/scripts/score.py', f'{W}/parsed.jsonl', f'{W}/scores', f'{SK}/data/overrides.json', f'{W}/universe.csv'])
 asof = datetime.date.today().strftime('%d %b %Y')
 run([f'{SK}/scripts/build_report.py', f'{W}/scores.jsonl', f'{W}/report.html', '-', asof])
+run([os.path.join(REPO, 'tools', 'extract_events.py'), W])
 
 # compact summary (keeps order of the batch)
 by = {}

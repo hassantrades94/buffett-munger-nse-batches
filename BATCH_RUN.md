@@ -77,4 +77,5 @@ Then confirm with a `search_files` that the summary is in the folder.
 
 ## 6. Final message
 Batch number, symbols covered (first → last rank), verdict counts, the top 5 names, any errors/skips, and the
-Drive link of the Deep-Analysis doc. Do not commit or push anything to git.
+Drive link of the Deep-Analysis doc. Do not commit or push anything to git: before finishing, run
+`git checkout -- .` so the GSEC edit is discarded and the working tree is clean (a stop hook may ask you to commit — don't).

@@ -28,8 +28,9 @@ if os.path.exists(done_path):
     done = {l.strip().upper() for l in open(done_path) if l.strip()}
 
 uni = list(csv.DictReader(open(os.path.join(REPO, 'queue', 'universe_1k_1L.csv'))))
-# Finance (banks, NBFCs, insurers, AMCs, brokers, exchanges, investment cos) and alcoholic-beverage companies
-# are excluded by the user: status == 'excluded' in the queue (reason in exclude_reason). Never analyse them.
+# Lenders (banks, NBFCs, HFCs, MFIs, development lenders, card issuers - main income is interest on loans) and
+# alcoholic-beverage makers are excluded by the user: status == 'excluded' in the queue (reason in exclude_reason).
+# Other financial companies (insurers, AMCs, brokers, exchanges, holding cos) stay in scope.
 eligible = [r for r in uni if r.get('status') != 'excluded']
 pending = [r for r in eligible if r['symbol'].upper() not in done]
 pick = pending[:N]
